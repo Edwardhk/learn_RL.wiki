@@ -48,3 +48,11 @@ This paper has been referred by lots of reinforcement learning publishing.
 ```
 TBC
 ```
+
+### 3. End-to-End Race Driving with Deep Reinforcement Learning
+Link : `https://team.inria.fr/rits/files/2018/02/ICRA18_EndToEndDriving_CameraReady.pdf`
+
+This paper focuses on advanced design on CNN, reward shaping and several learning strategies, overall performance of the agents are better than #2
+```
+TBC
+```
